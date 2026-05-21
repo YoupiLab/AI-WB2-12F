@@ -1,0 +1,5 @@
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/cli_cmds/pts_cli_cmds.c"
+# 1 "C:\\msys64\\home\\ridb4\\Ai-Thinker-WB2\\applications\\bluetooth\\ble_slave\\build_out\\blestack//"
+# 1 "<built-in>"
+# 1 "<command-line>"
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/cli_cmds/pts_cli_cmds.c"

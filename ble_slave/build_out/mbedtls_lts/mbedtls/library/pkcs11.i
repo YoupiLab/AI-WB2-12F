@@ -1,0 +1,122 @@
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/library/pkcs11.c"
+# 1 "C:\\msys64\\home\\ridb4\\Ai-Thinker-WB2\\applications\\bluetooth\\ble_slave\\build_out\\mbedtls_lts//"
+# 1 "<built-in>"
+# 1 "<command-line>"
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/library/pkcs11.c"
+# 24 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/library/pkcs11.c"
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/pkcs11.h" 1
+# 30 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/pkcs11.h"
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls_sample_config.h" 1
+# 178 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls_sample_config.h"
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/check_config.h" 1
+# 35 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/check_config.h"
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\limits.h" 1 3 4
+# 34 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\limits.h" 3 4
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\syslimits.h" 1 3 4
+
+
+
+
+
+
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\limits.h" 1 3 4
+# 195 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\limits.h" 3 4
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\limits.h" 1 3 4
+
+
+
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\newlib.h" 1 3 4
+# 14 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\newlib.h" 3 4
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\_newlib_version.h" 1 3 4
+# 15 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\newlib.h" 2 3 4
+# 5 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\limits.h" 2 3 4
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\sys\\cdefs.h" 1 3 4
+# 45 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\sys\\cdefs.h" 3 4
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 1 3 4
+
+
+
+
+
+
+
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\sys\\features.h" 1 3 4
+# 9 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 2 3 4
+# 41 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+
+# 41 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef signed char __int8_t;
+
+typedef unsigned char __uint8_t;
+# 55 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef short int __int16_t;
+
+typedef short unsigned int __uint16_t;
+# 77 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef long int __int32_t;
+
+typedef long unsigned int __uint32_t;
+# 103 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef long long int __int64_t;
+
+typedef long long unsigned int __uint64_t;
+# 134 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef signed char __int_least8_t;
+
+typedef unsigned char __uint_least8_t;
+# 160 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef short int __int_least16_t;
+
+typedef short unsigned int __uint_least16_t;
+# 182 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef long int __int_least32_t;
+
+typedef long unsigned int __uint_least32_t;
+# 200 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef long long int __int_least64_t;
+
+typedef long long unsigned int __uint_least64_t;
+# 214 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\machine\\_default_types.h" 3 4
+typedef long long int __intmax_t;
+
+
+
+
+
+
+
+typedef long long unsigned int __uintmax_t;
+
+
+
+
+
+
+
+typedef int __intptr_t;
+
+typedef unsigned int __uintptr_t;
+# 46 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\sys\\cdefs.h" 2 3 4
+
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include\\stddef.h" 1 3 4
+# 143 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include\\stddef.h" 3 4
+typedef int ptrdiff_t;
+# 209 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include\\stddef.h" 3 4
+typedef unsigned int size_t;
+# 321 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include\\stddef.h" 3 4
+typedef int wchar_t;
+# 48 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\sys\\cdefs.h" 2 3 4
+# 6 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\limits.h" 2 3 4
+# 1 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\sys\\syslimits.h" 1 3 4
+# 7 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\riscv64-unknown-elf\\include\\limits.h" 2 3 4
+# 196 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\limits.h" 2 3 4
+# 8 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\syslimits.h" 2 3 4
+# 35 "c:\\msys64\\home\\ridb4\\ai-thinker-wb2\\toolchain\\riscv\\msys\\lib\\gcc\\riscv64-unknown-elf\\10.2.0\\include-fixed\\limits.h" 2 3 4
+# 36 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/check_config.h" 2
+# 934 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/check_config.h"
+
+# 934 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/check_config.h"
+typedef int mbedtls_iso_c_forbids_empty_translation_units;
+# 179 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls_sample_config.h" 2
+# 31 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/include/mbedtls/pkcs11.h" 2
+# 25 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/security/mbedtls_lts/mbedtls/library/pkcs11.c" 2

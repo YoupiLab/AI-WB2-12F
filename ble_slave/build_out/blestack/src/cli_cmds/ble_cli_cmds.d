@@ -1,0 +1,91 @@
+src/cli_cmds/ble_cli_cmds.o: \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/cli_cmds/ble_cli_cmds.c \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/conn.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/bluetooth.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/printk.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/zephyr.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/zephyr/types.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/slist.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/dlist.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/bl_port.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/config.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/FreeRTOSConfig.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/platform.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/zephyr/types.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/work_q.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/atomic.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/util.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/utils/include/utils_string.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/net/buf.h \
+ c\:\msys64\home\ridb4\ai-thinker-wb2\components\network\ble\blestack\src\port\include\config.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/hci_host.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/toolchain.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/toolchain/gcc.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/toolchain/common.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/addr.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/hci_err.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/buf.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/gap.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/host/conn_internal.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/gatt.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/uuid.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/att.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/host/hci_core.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/FreeRTOS.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/FreeRTOSConfig.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/projdefs.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/portable.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/deprecated_definitions.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/portable/GCC/RISC-V/portmacro.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/mpu_wrappers.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/task.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/list.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/stage/cli/cli/include/cli.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/bl_port.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/cli_cmds/ble_cli_cmds.h \
+ C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blecontroller/ble_inc/ble_lib_api.h
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/conn.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/bluetooth.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/printk.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/zephyr.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/zephyr/types.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/slist.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/dlist.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/bl_port.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/config.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/FreeRTOSConfig.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/platform.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/zephyr/types.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/work_q.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/atomic.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/misc/util.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/utils/include/utils_string.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/net/buf.h:
+c\:\msys64\home\ridb4\ai-thinker-wb2\components\network\ble\blestack\src\port\include\config.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/hci_host.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/toolchain.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/toolchain/gcc.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/common/include/toolchain/common.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/addr.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/hci_err.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/buf.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/gap.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/host/conn_internal.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/gatt.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/uuid.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/include/bluetooth/att.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/host/hci_core.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/FreeRTOS.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/FreeRTOSConfig.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/projdefs.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/portable.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/deprecated_definitions.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/portable/GCC/RISC-V/portmacro.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/mpu_wrappers.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/task.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/platform/soc/bl602/freertos_riscv_ram/config/list.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/stage/cli/cli/include/cli.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/port/include/bl_port.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/cli_cmds/ble_cli_cmds.h:
+C\:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/ble/blecontroller/ble_inc/ble_lib_api.h:
+/home/ridb4/Ai-Thinker-WB2/components/network/ble/blestack/src/cli_cmds/ble_cli_cmds.c:

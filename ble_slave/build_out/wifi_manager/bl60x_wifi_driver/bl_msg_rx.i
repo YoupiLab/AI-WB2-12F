@@ -1,0 +1,5 @@
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/wifi_manager/bl60x_wifi_driver/bl_msg_rx.c"
+# 1 "C:\\msys64\\home\\ridb4\\Ai-Thinker-WB2\\applications\\bluetooth\\ble_slave\\build_out\\wifi_manager//"
+# 1 "<built-in>"
+# 1 "<command-line>"
+# 1 "C:/msys64/home/ridb4/Ai-Thinker-WB2/components/network/wifi_manager/bl60x_wifi_driver/bl_msg_rx.c"
